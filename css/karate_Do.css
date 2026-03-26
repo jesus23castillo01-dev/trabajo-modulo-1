@@ -1,98 +1,78 @@
+/* 1. Fondo Crema para todo el sitio */
 body {
-    background-color: rgb(252, 250, 242); /* se ve bien */
+    background-color: rgb(252, 250, 242) !important;
     color: rgb(40, 40, 40);
-    margin: 0;
-    font-family: 'Helvetica', sans-serif;
 }
-/* el header */
+
+/* 2. Header Marrón Claro */
 header {
-    background-color: rgb(222, 204, 180);
-    padding: 20px;
-    text-align: center;
+    background-color: rgb(222, 204, 180) !important;
+    border-bottom: 5px solid rgb(84, 58, 33) !important; /* Línea marrón oscuro */
 }
 
-header h1 {
-    color: rgb(84, 74, 9); 
-    margin-bottom: 10px;
-}
-
-nav ul {
-    list-style: none; 
-    padding: 0;
-    display: flex; 
-    justify-content: center;
-    gap: 20px;
-}
-
-nav a {
-    text-decoration: none;
-    color: rgb(84, 74, 9); /* mismo tono */
+/* 3. Títulos en Marrón Oscuro */
+h1, h2, h3, label {
+    color: rgb(84, 58, 33) !important;
     font-weight: bold;
 }
 
-/* Sección de Introducción */
-.introduccion {
-    max-width: 800px;
-    margin: 40px auto;
-    padding: 20px;
-    text-align: center;
+/* 4. Navegación (Links) */
+.nav-links a {
+    text-decoration: none;
+    color: rgb(84, 58, 33) !important;
+    font-weight: bold;
+    padding: 8px 15px;
+    transition: 0.3s;
 }
 
-.foto-principal {
-    width: 100%;
-    max-width: 600px;
-    border-radius: 10px; /* Bordes redondeados para que se vea sousou */
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+/* El botón activo o al pasar el mouse se pone Marrón Oscuro con letras crema, nice*/
+.nav-links a:hover, .nav-links a.active {
+    background-color: rgb(84, 58, 33) !important;
+    color: rgb(252, 250, 242) !important;
+    border-radius: 5px;
 }
 
-/* Footer */
+/* 5. Botón de Formulario y Botón de Inicio */
+.btn-karate {
+    background-color: rgb(84, 58, 33) !important;
+    color: rgb(252, 250, 242) !important;
+    border: none !important;
+    font-weight: bold;
+}
+
+.btn-karate:hover {
+    background-color: rgb(54, 38, 21) !important; /* Un marrón aún más oscurito al tocarlo */
+}
+
+/* 6. Tabla de la página de Información */
+.table-custom thead {
+    background-color: rgb(84, 58, 33) !important; /* Encabezado marrón */
+}
+
+.table-custom thead th {
+    color: white !important;
+}
+
+/* 7. Footer Marrón Profundo (mboe que se hacia) */
 footer {
-    background-color: rgb(161, 141, 116); /* Marrón más "oscuro" (ver bien si lo cambio después)*/
-    color: white;
-    text-align: center;
-    padding: 20px;
-    position: relative;
-    bottom: 0;
-    width: 100%;
-}
-/* IMPORTANTE!!!! */
-/*ESTO TODO ES DE LA PAGINA DE INFO*/
-.contenedor-info {
-    max-width: 800px;
-    margin: 40px auto;
-    padding: 20px;
+    background-color: rgb(54, 38, 21) !important;
+    color: rgb(222, 204, 180) !important;
 }
 
-.lista-beneficios {
-    text-align: left;
-    display: inline-block;
-    margin-top: 15px;
+/* 8. Estilo de las imágenes (El borde blanco con sombrita) */
+.border-marron {
+    border: 8px solid white !important;
+    outline: 2px solid rgb(84, 58, 33);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
 }
 
-.lista-beneficios li {
-    margin-bottom: 12px;
-    font-size: 1.1rem;
-}
-
-/* Estilo de la tabla */
-.tabla-cinturones {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 25px;
-    background-color: white; /* Resalta nien*/
-}
-
-.tabla-cinturones th, .tabla-cinturones td {
-    border: 1px solid rgb(222, 204, 180); /* El marrón claro del header */
-    padding: 12px;
-    text-align: center;
-}
-
-.tabla-cinturones th {
-    background-color: rgb(84, 74, 9); /* mismo tono */
-    color: white;
-}
-
-.tabla-cinturones tr:nth-child(even) {
-    background-color: rgb(252, 250, 242); /* Filas alternas con el crema */
+/* =========================================
+    REGLAS RESPONSIVE (Ajuste de pantalla) IMPORTANTE IMPORTANTE 
+   ========================================= */
+@media (max-width: 768px) {
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
 }
