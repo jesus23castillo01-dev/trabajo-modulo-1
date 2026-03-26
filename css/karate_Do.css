@@ -1,0 +1,57 @@
+body {
+    background-color: rgb(252, 250, 242); /* se ve bien */
+    color: rgb(40, 40, 40);
+    margin: 0;
+    font-family: 'Helvetica', sans-serif;
+}
+/* el header */
+header {
+    background-color: rgb(222, 204, 180);
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: rgb(84, 74, 9); 
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none; 
+    padding: 0;
+    display: flex; 
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(84, 74, 9); /* mismo tono */
+    font-weight: bold;
+}
+
+/* Sección de Introducción */
+.introduccion {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.foto-principal {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 10px; /* Bordes redondeados para que se vea sousou */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+    background-color: rgb(161, 141, 116); /* Marrón más "oscuro" (ver bien si lo cambio después)*/
+    color: white;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
