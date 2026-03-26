@@ -55,3 +55,44 @@ footer {
     bottom: 0;
     width: 100%;
 }
+/* IMPORTANTE!!!! */
+/*ESTO TODO ES DE LA PAGINA DE INFO*/
+.contenedor-info {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.lista-beneficios {
+    text-align: left;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.lista-beneficios li {
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+
+/* Estilo de la tabla */
+.tabla-cinturones {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white; /* Resalta nien*/
+}
+
+.tabla-cinturones th, .tabla-cinturones td {
+    border: 1px solid rgb(222, 204, 180); /* El marrón claro del header */
+    padding: 12px;
+    text-align: center;
+}
+
+.tabla-cinturones th {
+    background-color: rgb(84, 74, 9); /* mismo tono */
+    color: white;
+}
+
+.tabla-cinturones tr:nth-child(even) {
+    background-color: rgb(252, 250, 242); /* Filas alternas con el crema */
+}
