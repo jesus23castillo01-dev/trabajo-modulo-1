@@ -1,26 +1,27 @@
 // empiezo con la calculadora 
+// cambié la calcu
 const display = document.getElementById('display');
+let precioBase = 0;
 
-function agregarAlDisplay(valor) {
-    if (display.value === "0") display.value = "";
-    display.value += valor;
+function seleccionarPlan(precio, nombrePlan) {
+    precioBase = precio;
+    document.getElementById('planTxt').innerText = nombrePlan;
+    actualizarPrecio();
 }
 
-function limpiar() {
-    display.value = "0";
-}
+function actualizarPrecio() {
+    const checkTarjeta = document.getElementById('checkTarjeta');
+    const displayTotal = document.getElementById('totalPrecio');
+    
+    if (precioBase === 0) return; // No hace nada si no eligió plan
 
-function borrarUno() {
-    display.value = display.value.slice(0, -1);
-    if (display.value === "") display.value = "0";
-}
+    let precioFinal = precioBase;
 
-function calcular() {
-    try {
-        // eval() realiza la operación matemática del string
-        display.value = eval(display.value);
-    } catch (error) {
-        display.value = "Error";
-        setTimeout(limpiar, 1500);
+    // Si el switch está activo, sumamos el 15%
+    if (checkTarjeta.checked) {
+        precioFinal = precioBase * 1.15;
     }
+
+    // Mostramos el precio con máximo 2 decimales
+    displayTotal.innerText = precioFinal.toFixed(2);
 }
