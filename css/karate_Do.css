@@ -86,3 +86,19 @@ footer {
 .calc-btn:active {
     transform: scale(0.95);
 }
+
+/* estilos de la lista de tareas, (mejorables)  */
+.list-group-item {
+    transition: all 0.3s ease;
+    border-left: 5px solid transparent;
+}
+
+.list-group-item:hover {
+    border-left: 5px solid rgb(84, 58, 33);
+    background-color: #f8f9fa;
+}
+
+.list-group-item-success {
+    background-color: #d4edda !important;
+    opacity: 0.7;
+}
