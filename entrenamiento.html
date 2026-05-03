@@ -39,37 +39,31 @@
                 </div>
             </div>
 
-            <!-- SECCIÓN 2: CALCULADORA (Puntaje de Torneo) -->
+            
             <div class="col-12 col-lg-6">
-                <div class="p-4 bg-white rounded shadow-sm border-marron-fino">
-                    <h2 class="h4 mb-4">🧮 Calculadora de Puntaje</h2>
-                    <input type="text" id="display" class="form-control mb-3 text-end fs-3 bg-light" readonly value="0">
-                    <div class="row g-2">
-                        <!-- Botones de la calculadora -->
-                        <div class="col-3"><button class="btn btn-outline-dark w-100 calc-btn" onclick="limpiar()">C</button></div>
-                        <div class="col-3"><button class="btn btn-outline-dark w-100 calc-btn" onclick="agregarAlDisplay('/')">/</button></div>
-                        <div class="col-3"><button class="btn btn-outline-dark w-100 calc-btn" onclick="agregarAlDisplay('*')">x</button></div>
-                        <div class="col-3"><button class="btn btn-outline-dark w-100 calc-btn" onclick="borrarUno()">←</button></div>
-                        
-                        <div class="col-3"><button class="btn btn-light w-100 calc-btn" onclick="agregarAlDisplay('7')">7</button></div>
-                        <div class="col-3"><button class="btn btn-light w-100 calc-btn" onclick="agregarAlDisplay('8')">8</button></div>
-                        <div class="col-3"><button class="btn btn-light w-100 calc-btn" onclick="agregarAlDisplay('9')">9</button></div>
-                        <div class="col-3"><button class="btn btn-outline-dark w-100 calc-btn" onclick="agregarAlDisplay('-')">-</button></div>
-
-                        <div class="col-3"><button class="btn btn-light w-100 calc-btn" onclick="agregarAlDisplay('4')">4</button></div>
-                        <div class="col-3"><button class="btn btn-light w-100 calc-btn" onclick="agregarAlDisplay('5')">5</button></div>
-                        <div class="col-3"><button class="btn btn-light w-100 calc-btn" onclick="agregarAlDisplay('6')">6</button></div>
-                        <div class="col-3"><button class="btn btn-outline-dark w-100 calc-btn" onclick="agregarAlDisplay('+')">+</button></div>
-
-                        <div class="col-3"><button class="btn btn-light w-100 calc-btn" onclick="agregarAlDisplay('1')">1</button></div>
-                        <div class="col-3"><button class="btn btn-light w-100 calc-btn" onclick="agregarAlDisplay('2')">2</button></div>
-                        <div class="col-3"><button class="btn btn-light w-100 calc-btn" onclick="agregarAlDisplay('3')">3</button></div>
-                        <div class="col-9"><button class="btn btn-karate w-100 calc-btn" onclick="calcular()">=</button></div>
-                    </div>
-                </div>
+    <div class="p-4 bg-white rounded shadow-sm border-marron-fino">
+        <h2 class="h4 mb-4">🧮 Cotizador de Mensualidad</h2>
+        
+        <div class="mb-4">
+            <label class="form-label fw-bold">Seleccione el plan:</label>
+            <div class="d-grid gap-2">
+                <button class="btn btn-outline-dark shadow-sm" onclick="seleccionarPlan(1500, '1 Mes')">1 Mes - $1500</button>
+                <button class="btn btn-outline-dark shadow-sm" onclick="seleccionarPlan(4000, '3 Meses (Promo)')">3 Meses - $4000</button>
+                <button class="btn btn-outline-dark shadow-sm" onclick="seleccionarPlan(7000, '6 Meses (Súper Promo)')">6 Meses - $7000</button>
             </div>
         </div>
-    </main>
+
+        <div class="form-check form-switch mb-4">
+            <input class="form-check-input" type="checkbox" id="checkTarjeta" onchange="actualizarPrecio()">
+            <label class="form-check-label fw-bold" for="checkTarjeta">Pago con Tarjeta de Crédito (+15%)</label>
+        </div>
+
+        <div class="p-3 rounded bg-light border">
+            <p class="mb-1 text-muted">Plan seleccionado: <span id="planTxt">Ninguno</span></p>
+            <h3 class="mb-0">Total: $<span id="totalPrecio">0</span></h3>
+        </div>
+    </div>
+</div>
 
     <footer class="py-4">
         <div class="container text-center text-white">
