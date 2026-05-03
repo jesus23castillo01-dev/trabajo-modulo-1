@@ -76,3 +76,13 @@ footer {
         gap: 10px;
     }
 }
+// agrego los estilos de la calcu 
+.calc-btn {
+    height: 50px;
+    font-size: 1.2rem;
+    transition: transform 0.1s ease;
+}
+
+.calc-btn:active {
+    transform: scale(0.95);
+}
