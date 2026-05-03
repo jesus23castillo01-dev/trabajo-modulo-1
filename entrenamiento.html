@@ -23,22 +23,22 @@
         </div>
     </header>
 
-    <main class="container my-5">
-        <div class="row g-5">
-            <!-- SECCIÓN 1: LISTA DE TAREAS (Dojo Checklist) -->
-            <div class="col-12 col-lg-6">
-                <div class="p-4 bg-white rounded shadow-sm border-marron-fino">
-                    <h2 class="h4 mb-4">🥋 Checklist de Entrenamiento</h2>
-                    <div class="input-group mb-3">
-                        <input type="text" id="tareaInput" class="form-control" placeholder="Ej: Practicar Kata Heian Shodan">
-                        <button class="btn btn-karate" id="btnAgregar">Agregar</button>
-                    </div>
-                    <ul id="listaTareas" class="list-group list-group-flush">
-                        <!-- Las tareas se cargarán aquí con JS -->
-                    </ul>
-                </div>
-            </div>
+    <div class="col-12 col-lg-6">
+    <div class="p-4 bg-white rounded shadow-sm border-marron-fino h-100">
+        <h2 class="h4 mb-4">🥋 Tareas de Entrenamiento</h2>
+        
+        <!-- Input para nueva tarea -->
+        <div class="input-group mb-3">
+            <input type="text" id="tareaInput" class="form-control" placeholder="Ej: Repasar Kata Heian Shodan...">
+            <button class="btn btn-karate" id="btnAgregar">Agregar</button>
+        </div>
 
+        <!-- Contenedor de la lista -->
+        <ul id="listaTareas" class="list-group list-group-flush">
+            <!-- Aquí JS inyectará las tareas -->
+        </ul>
+    </div>
+</div>
             
             <div class="col-12 col-lg-6">
     <div class="p-4 bg-white rounded shadow-sm border-marron-fino">
