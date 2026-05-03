@@ -29,7 +29,6 @@ function actualizarPrecio() {
 
 /* agrego la lista de tareas */ 
 
-
 const tareaInput = document.getElementById('tareaInput');
 const btnAgregar = document.getElementById('btnAgregar');
 const listaTareas = document.getElementById('listaTareas');
@@ -54,7 +53,7 @@ btnAgregar.onclick = function() {
     }
 };
 
-
+// Función para mostrar las tareas en el HTML (Manipulación del DOM)
 function renderizarTareas() {
     listaTareas.innerHTML = ""; // Limpiar antes de redibujar
     
@@ -78,7 +77,7 @@ function renderizarTareas() {
     });
 }
 
-/* Función para marcar/desmarcar */
+// Función para marcar/desmarcar (Interactividad)
 function alternarTarea(id) {
     misTareas = misTareas.map(t => {
         if (t.id === id) t.completada = !t.completada;
@@ -87,8 +86,9 @@ function alternarTarea(id) {
     renderizarTareas();
 }
 
-/* Función para eliminar */
+// Función para eliminar (Requisito: Eliminar tareas)
 function borrarTarea(id) {
     misTareas = misTareas.filter(t => t.id !== id);
     renderizarTareas();
 }
+/*me gustaría agregar más cosas, pero se vienen los parciales*/

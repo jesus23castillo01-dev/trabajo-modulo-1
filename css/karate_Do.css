@@ -76,7 +76,9 @@ footer {
         gap: 10px;
     }
 }
+
 /* agrego los estilos de la calcu */
+
 .calc-btn {
     height: 50px;
     font-size: 1.2rem;
@@ -88,6 +90,7 @@ footer {
 }
 
 /* estilos de la lista de tareas, (mejorables)  */
+
 .list-group-item {
     transition: all 0.3s ease;
     border-left: 5px solid transparent;
